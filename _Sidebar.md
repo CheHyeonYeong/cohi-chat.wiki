@@ -106,12 +106,12 @@
 
 ### 🔗 참고 자료
 - [유용한 링크](유용한-링크)
-  - [Gradle] Gradle 이해하기 시리즈 (공식 문서 링크도 정리되어 있어서 Good)
-    - 1) https://mark-kim.blog/gradle_basic_1/
-    - 2) https://mark-kim.blog/gradle_basic_2/
-    - 3) https://mark-kim.blog/gradle_basic_3/
-    - 4) https://mark-kim.blog/gradle_basic_4/
-    - 5) https://mark-kim.blog/gradle_basic_5/
+  - [Gradle] Gradle 이해하기 시리즈 
+    - 1. https://mark-kim.blog/gradle_basic_1/
+    - 2. https://mark-kim.blog/gradle_basic_2/
+    - 3. https://mark-kim.blog/gradle_basic_3/
+    - 4. https://mark-kim.blog/gradle_basic_4/
+    - 5. https://mark-kim.blog/gradle_basic_5/
 - [학습 자료](학습-자료)
 - [레퍼런스](레퍼런스)
 
