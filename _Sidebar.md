@@ -107,7 +107,7 @@
 ### 🔗 참고 자료
 - [유용한 링크](유용한-링크)
   - [Gradle] Gradle 이해하기 시리즈 
-    - 1. https://mark-kim.blog/gradle_basic_1/
+    - [1](https://mark-kim.blog/gradle_basic_1/)
     - 2. https://mark-kim.blog/gradle_basic_2/
     - 3. https://mark-kim.blog/gradle_basic_3/
     - 4. https://mark-kim.blog/gradle_basic_4/
