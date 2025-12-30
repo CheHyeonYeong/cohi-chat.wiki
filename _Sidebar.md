@@ -99,7 +99,7 @@
     - [코헤](https://velog.io/@gusdudco6/cohiChat1)
   - [2주차 회고록](2주차)
     - [타르트]()
-    - [코헤]()
+    - [코헤](https://velog.io/@gusdudco6/cohi-chat2)
 
 ---
 
