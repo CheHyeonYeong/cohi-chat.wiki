@@ -93,12 +93,12 @@
 
 ### 📅 회고록
 - 1주차 회고록
- - [타르트](https://velog.io/@emprimula/1%EC%A3%BC%EC%B0%A8-Cohi-chat-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
- - [코헤](https://velog.io/@gusdudco6/cohiChat1)
+  - [타르트](https://velog.io/@emprimula/1%EC%A3%BC%EC%B0%A8-Cohi-chat-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+  - [코헤](https://velog.io/@gusdudco6/cohiChat1)
 - 2주차 회고록
- - [타르트](https://velog.io/@emprimula/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
- - [코헤 2주차 회고록 1](https://velog.io/@gusdudco6/cohi-chat2)
- - [코헤 2주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat2-le19iwea)
+  - [타르트](https://velog.io/@emprimula/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+  - [코헤 2주차 회고록 1](https://velog.io/@gusdudco6/cohi-chat2)
+  - [코헤 2주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat2-le19iwea)
 - 3주차 회고록
 
 ---
