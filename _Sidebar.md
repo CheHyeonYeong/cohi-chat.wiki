@@ -98,17 +98,12 @@
     - [코헤](https://velog.io/@gusdudco6/cohiChat1)
   - [2주차 회고록](2주차)
     - [타르트](https://velog.io/@emprimula/2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-    - [코헤](https://velog.io/@gusdudco6/cohi-chat2)
+    - [코헤 2주차 회고록 1](https://velog.io/@gusdudco6/cohi-chat2)
+    - [코헤 2주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat2-le19iwea)
 
 ---
 
 ### 🔗 참고 자료
 - [유용한 링크](유용한-링크)
 - [학습 자료](학습-자료)
-- [레퍼런스](레퍼런스)
-
----
-
-### 📞 연락처
-- [팀원 연락처](팀원-연락처)
-- [이슈 문의](이슈-문의)
+- [레퍼런스](https://product.kyobobook.co.kr/detail/S000218324035)
