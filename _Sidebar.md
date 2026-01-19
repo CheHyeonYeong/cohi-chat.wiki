@@ -100,6 +100,9 @@
   - [코헤 2주차 회고록 1](https://velog.io/@gusdudco6/cohi-chat2)
   - [코헤 2주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat2-le19iwea)
 - 3주차 회고록
+  - [타르트 3주차 회고록 1](https://velog.io/@emprimula/cohichat3-1)
+  - [타르트 3주차 회고록 2](https://velog.io/@emprimula/cohichat3-2)
+  - [타르트 3주차 회고록 3](https://velog.io/@emprimula/cohichat3-3)
 
 ---
 
