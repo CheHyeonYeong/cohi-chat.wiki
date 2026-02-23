@@ -90,6 +90,8 @@
   - [코헤 3~4주차 회고록 1](https://velog.io/@gusdudco6/cohi-chat-3-1)
   - [코헤 3~4주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat-3-2)
 - 5주차 회고록
+  - [코헤 5주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat-5)
+- 6주차 회고록
 
 ---
 
