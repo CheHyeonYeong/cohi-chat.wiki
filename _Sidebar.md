@@ -92,6 +92,7 @@
 - 5주차 회고록
   - [코헤 5주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat-5)
 - 6주차 회고록
+  - [코헤 6주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat-6)
 
 ---
 
