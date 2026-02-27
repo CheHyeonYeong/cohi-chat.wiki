@@ -1,5 +1,3 @@
-# 🛡️ 인증/인가 시스템 기술 명세 (Authentication & Authorization)
-
 ## 1. 아키텍처 개요 (Overview)
 
 본 문서는 **cohi-chat** 프로젝트의 보안 아키텍처와 구현 상세를 다룹니다.
