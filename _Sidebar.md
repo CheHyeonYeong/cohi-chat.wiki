@@ -49,7 +49,7 @@
 ### 📚 API 문서
 - [Swagger UI](http://54.180.118.178:8080/api/swagger-ui/index.html)
 - [API 엔드포인트](API-엔드포인트)
-- [인증/인가](인증-인가)
+- [인증/인가 시스템 기술 명세 (Authentication & Authorization)](인증-인가)
 
 ---
 
