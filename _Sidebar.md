@@ -92,8 +92,8 @@
 - 5주차 회고록
   - [코헤 5주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat-5)
 - 6주차 회고록
+  - [타르트 5~6주차 회고록](https://velog.io/@emprimula/cohichat56)
   - [코헤 6주차 회고록 2](https://velog.io/@gusdudco6/cohi-chat-6)
-
 ---
 
 ### 🔗 참고 자료
