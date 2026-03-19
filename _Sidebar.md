@@ -47,6 +47,7 @@
 ---
 
 ### 📚 API 문서
+- [grafana](http://43.203.212.164:3000/?orgId=1&from=now-6h&to=now&timezone=browser)
 - [Swagger UI](http://54.180.118.178:8080/api/swagger-ui/index.html)
 - [API 엔드포인트](API-엔드포인트)
 - [인증/인가 시스템 기술 명세](인증-인가)
